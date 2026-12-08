@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Cache & logs
+.cache/
+*.cache
+*_cache.json
+*.sqlite
+*.db
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,661 @@
+{
+  "timestamp_utc": "2026-12-08T12:25:05.780730+00:00",
+  "dataset_path": "data/test_reviews.csv",
+  "model": "gemini-4-hydrogen",
+  "dataset_summary": {
+    "total": 66,
+    "tone_distribution": {
+      "Positive": 22,
+      "Neutral": 22,
+      "Negative": 22
+    },
+    "sarcastic_count": 12,
+    "mixed_count": 11,
+    "no_topic_count": 8
+  },
+  "systems": {
+    "keyword_baseline": {
+      "status": "completed",
+      "total_examples": 66,
+      "error_count": 0,
+      "tone_accuracy": 0.6212,
+      "macro_f1": 0.6069,
+      "per_class_tone": {
+        "Positive": {
+          "precision": 0.6923,
+          "recall": 0.8182,
+          "f1": 0.75,
+          "support": 22
+        },
+        "Neutral": {
+          "precision": 0.5357,
+          "recall": 0.6818,
+          "f1": 0.6,
+          "support": 22
+        },
+        "Negative": {
+          "precision": 0.6667,
+          "recall": 0.3636,
+          "f1": 0.4706,
+          "support": 22
+        }
+      },
+      "confusion_matrix": {
+        "Positive": {
+          "Positive": 18,
+          "Neutral": 4,
+          "Negative": 0,
+          "ERROR": 0
+        },
+        "Neutral": {
+          "Positive": 3,
+          "Neutral": 15,
+          "Negative": 4,
+          "ERROR": 0
+        },
+        "Negative": {
+          "Positive": 5,
+          "Neutral": 9,
+          "Negative": 8,
+          "ERROR": 0
+        }
+      },
+      "topic_macro_f1": 0.9588,
+      "topic_exact_match_accuracy": 0.8788,
+      "per_topic": {
+        "qiymət": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "xidmət": {
+          "precision": 0.9474,
+          "recall": 1.0,
+          "f1": 0.973,
+          "support": 18
+        },
+        "keyfiyyət": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "support": 24
+        },
+        "çatdırılma": {
+          "precision": 0.8571,
+          "recall": 0.96,
+          "f1": 0.9057,
+          "support": 25
+        }
+      },
+      "sarcastic_subset": {
+        "count": 12,
+        "tone_accuracy": 0.0,
+        "sarcasm_flag_recall": 0.0
+      },
+      "misclassified_count": 33,
+      "misclassified_examples": [
+        {
+          "id": 6,
+          "review_text": "Sifariş verdiyim gün çatdırdılar, satıcı da çox diqqətli idi.",
+          "gold_tone": "Positive",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "çatdırılma",
+            "xidmət"
+          ],
+          "pred_topics": [
+            "xidmət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 9,
+          "review_text": "Qiyməti büdcəyə uyğundur, servis heyəti də seçimdə çox kömək etdi.",
+          "gold_tone": "Positive",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "qiymət",
+            "xidmət"
+          ],
+          "pred_topics": [
+            "qiymət",
+            "xidmət"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 12,
+          "review_text": "Keyfiyeti bombadi, catdirilma da suretli idi, razi qaldim.",
+          "gold_tone": "Positive",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "keyfiyyət",
+            "çatdırılma"
+          ],
+          "pred_topics": [
+            "keyfiyyət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 16,
+          "review_text": "Great product quality and fair price, arrived right on time.",
+          "gold_tone": "Positive",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "keyfiyyət",
+            "qiymət",
+            "çatdırılma"
+          ],
+          "pred_topics": [
+            "qiymət",
+            "keyfiyyət"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 17,
+          "review_text": "Kuryer çox nəzakətli idi, üstəlik qiymət də bazarla müqayisədə ucuzdur.",
+          "gold_tone": "Positive",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "çatdırılma",
+            "qiymət"
+          ],
+          "pred_topics": [
+            "qiymət",
+            "xidmət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 18,
+          "review_text": "Dikişləri və parçası əla vəziyyətdədir, yuyulandan sonra da korlanmadı.",
+          "gold_tone": "Positive",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "keyfiyyət"
+          ],
+          "pred_topics": [
+            "keyfiyyət"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 21,
+          "review_text": "Əla təcrübə oldu, yenidən buradan sifariş edəcəyəm.",
+          "gold_tone": "Positive",
+          "pred_tone": "Positive",
+          "gold_topics": [],
+          "pred_topics": [
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 23,
+          "review_text": "Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Negative",
+          "gold_topics": [
+            "çatdırılma",
+            "keyfiyyət"
+          ],
+          "pred_topics": [
+            "keyfiyyət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 25,
+          "review_text": "Xidmət səviyyəsi yaxşı idi, amma kuryer 2 gün gec gəldi.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "xidmət",
+            "çatdırılma"
+          ],
+          "pred_topics": [
+            "xidmət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 26,
+          "review_text": "Məhsul keyfiyyətcə normaldır, amma bu qiymətə daha yaxşısını gözləyirdim.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "keyfiyyət",
+            "qiymət"
+          ],
+          "pred_topics": [
+            "qiymət",
+            "keyfiyyət"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 30,
+          "review_text": "Servis əladır, amma qiymətlər son vaxtlar xeyli qalxıb.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "xidmət",
+            "qiymət"
+          ],
+          "pred_topics": [
+            "qiymət",
+            "xidmət"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 31,
+          "review_text": "Keyfiyeti pis deyil, sadece catdirilma bir az uzandi, idare eder.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Negative",
+          "gold_topics": [
+            "keyfiyyət",
+            "çatdırılma"
+          ],
+          "pred_topics": [
+            "keyfiyyət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 32,
+          "review_text": "Доставка вовремя, но цена немного завышена.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Negative",
+          "gold_topics": [
+            "çatdırılma",
+            "qiymət"
+          ],
+          "pred_topics": [
+            "qiymət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 33,
+          "review_text": "Sifarişi dünən rəsmiləşdirdim, hazırda gözləmə mərhələsindədir.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Neutral",
+          "gold_topics": [],
+          "pred_topics": [
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 37,
+          "review_text": "Qiymət bazar ortalamasındadır, nə baha, nə də ucuz.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Negative",
+          "gold_topics": [
+            "qiymət"
+          ],
+          "pred_topics": [
+            "qiymət"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 39,
+          "review_text": "İlk dəfədir sifariş edirəm, hələ tam fikir formalaşmayıb.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Neutral",
+          "gold_topics": [],
+          "pred_topics": [
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 40,
+          "review_text": "Norm mehsuldu, ne super ne pis, adi gunluk istifade ucun gedir.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "keyfiyyət"
+          ],
+          "pred_topics": [],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 41,
+          "review_text": "Qablaşdırma sadə idi, məhsul da adi mağazalardakı kimidir.",
+          "gold_tone": "Neutral",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "çatdırılma",
+            "keyfiyyət"
+          ],
+          "pred_topics": [
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 45,
+          "review_text": "Əla, sifarişim cəmi 3 həftəyə gəldi, bu sürət rekorddur!",
+          "gold_tone": "Negative",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "çatdırılma"
+          ],
+          "pred_topics": [
+            "çatdırılma"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 46,
+          "review_text": "Bravo, operator sualıma cavab vermək əvəzinə telefonu üzümə qapatdı, əsl peşəkarlıq!",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "xidmət"
+          ],
+          "pred_topics": [
+            "xidmət"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 47,
+          "review_text": "Super qiymətdir vallah, bazar qiymətindən cəmi iki dəfə baha satırsınız, halal olsun.",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "qiymət"
+          ],
+          "pred_topics": [
+            "qiymət"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 48,
+          "review_text": "Möhtəşəm keyfiyyətdir, ilk günündəcə cırılıb əlimdə qaldı, təşəkkürlər!",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "keyfiyyət"
+          ],
+          "pred_topics": [
+            "keyfiyyət"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 49,
+          "review_text": "Çox sağ olun, 1 saat əvəzinə cəmi 2 günə gətirdiniz, tələsməyə ehtiyac yox idi.",
+          "gold_tone": "Negative",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "çatdırılma"
+          ],
+          "pred_topics": [
+            "çatdırılma"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 50,
+          "review_text": "Müştəri xidmətinizə heyran qaldım, 4 gündür yazdığım mesaja hələ də cavab yoxdur.",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "xidmət"
+          ],
+          "pred_topics": [
+            "xidmət"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 51,
+          "review_text": "Əla endirim eləmisiniz, dünən 50 manat olan malı bu gün 65-ə 'endirmisiniz'.",
+          "gold_tone": "Negative",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "qiymət"
+          ],
+          "pred_topics": [
+            "qiymət"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 52,
+          "review_text": "Kuryer o qədər diqqətlidir ki, qutunu qapının ağzına atıb qaçıb, afərin!",
+          "gold_tone": "Negative",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "çatdırılma"
+          ],
+          "pred_topics": [
+            "çatdırılma"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 53,
+          "review_text": "Tam originaldır deyəsən, plastik iyi bütün otağı bürüyüb, keyfiyyət zirvədədir.",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "keyfiyyət"
+          ],
+          "pred_topics": [
+            "keyfiyyət"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 54,
+          "review_text": "Super servis, mağazada satıcılar müştəriyə baxmaq belə istəmir, çox qonaqpərvərsiniz.",
+          "gold_tone": "Negative",
+          "pred_tone": "Positive",
+          "gold_topics": [
+            "xidmət"
+          ],
+          "pred_topics": [
+            "xidmət"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 55,
+          "review_text": "Sifariş yarımçıq gəldi, üstəlik kuryer kobud danışdı. Həqiqətən mükəmməl təcrübə idi!",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "çatdırılma",
+            "xidmət"
+          ],
+          "pred_topics": [
+            "xidmət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 56,
+          "review_text": "Ela mehsuldu vallah, 2 defe isledenden sonra xarab oldu, pullar halaliniz olsun.",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "keyfiyyət",
+            "qiymət"
+          ],
+          "pred_topics": [
+            "qiymət",
+            "keyfiyyət"
+          ],
+          "is_sarcastic": true,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 57,
+          "review_text": "Məhsul qırıq və işləməyən vəziyyətdə gəldi, keyfiyyəti bərbaddır.",
+          "gold_tone": "Negative",
+          "pred_tone": "Negative",
+          "gold_topics": [
+            "keyfiyyət"
+          ],
+          "pred_topics": [
+            "keyfiyyət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 62,
+          "review_text": "Kuryer ünvanı tapa bilmədi və nəzakətsiz danışdı, bir də sifariş vermərəm.",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "çatdırılma",
+            "xidmət"
+          ],
+          "pred_topics": [
+            "xidmət",
+            "çatdırılma"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        },
+        {
+          "id": 64,
+          "review_text": "Qimetler cox baha, xidmet de sifir, hec meslehet gormurem.",
+          "gold_tone": "Negative",
+          "pred_tone": "Neutral",
+          "gold_topics": [
+            "qiymət",
+            "xidmət"
+          ],
+          "pred_topics": [
+            "qiymət",
+            "xidmət"
+          ],
+          "is_sarcastic": false,
+          "pred_sarcasm_detected": false,
+          "confidence": 0.65,
+          "error": null
+        }
+      ]
+    },
+    "llm_without_sarcasm": {
+      "status": "not_run_missing_api_key"
+    },
+    "llm_with_sarcasm": {
+      "status": "not_run_missing_api_key"
+    }
+  }
+}

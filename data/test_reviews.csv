@@ -1,0 +1,67 @@
+id,review_text,tone,topics,is_sarcastic,is_mixed,notes
+1,"Məhsulun keyfiyyəti həqiqətən əladır, materialı çox möhkəmdir.",Positive,keyfiyyət,false,false,clean_az
+2,"Kuryer sifarişi vaxtından tez və səliqəli şəkildə gətirdi, təşəkkürlər!",Positive,çatdırılma,false,false,clean_az
+3,"Qiymətlər digər mağazalara nisbətən çox münasibdir, endirimlər də əladır.",Positive,qiymət,false,false,clean_az
+4,"Müştəri xidməti sualıma dərhal cavab verdi, çox mədəni yanaşma var.",Positive,xidmət,false,false,clean_az
+5,"Həm qiyməti sərfəlidir, həm də keyfiyyəti gözlədiyimdən yüksək çıxdı.",Positive,qiymət|keyfiyyət,false,false,multi_topic
+6,"Sifariş verdiyim gün çatdırdılar, satıcı da çox diqqətli idi.",Positive,çatdırılma|xidmət,false,false,multi_topic
+7,"Məhsul tam təsvir olunduğu kimidir, işləməsi problemsizdir.",Positive,keyfiyyət,false,false,clean_az
+8,"Paketlenməsi çox yaxşı idi, heç bir zədə olmadan ünvana çatdı.",Positive,çatdırılma,false,false,clean_az
+9,"Qiyməti büdcəyə uyğundur, servis heyəti də seçimdə çox kömək etdi.",Positive,qiymət|xidmət,false,false,multi_topic
+10,"Çox bəyəndim, hər kəsə tövsiyə edirəm!",Positive,,false,false,no_topic
+11,"Mağazanızdan alış-veriş etmək həmişə xoşdur, uğurlar arzulayıram.",Positive,,false,false,no_topic
+12,"Keyfiyeti bombadi, catdirilma da suretli idi, razi qaldim.",Positive,keyfiyyət|çatdırılma,false,false,typos_slang
+13,"Qiymeti chox serfelidi, meslehet gorurem.",Positive,qiymət,false,false,typos_slang
+14,"Operator xidməti super, problemi 5 dəqiqəyə həll etdilər.",Positive,xidmət,false,false,clean_az
+15,"Качество отличное, доставка быстрая, спасибо!",Positive,keyfiyyət|çatdırılma,false,false,russian
+16,"Great product quality and fair price, arrived right on time.",Positive,keyfiyyət|qiymət|çatdırılma,false,false,english
+17,"Kuryer çox nəzakətli idi, üstəlik qiymət də bazarla müqayisədə ucuzdur.",Positive,çatdırılma|qiymət,false,false,multi_topic
+18,"Dikişləri və parçası əla vəziyyətdədir, yuyulandan sonra da korlanmadı.",Positive,keyfiyyət,false,false,clean_az
+19,"Dəstək komandası hər detalı səbirlə izah etdi, çox razı qaldım.",Positive,xidmət,false,false,clean_az
+20,"Bütün ailə üçün aldıq, qiymət-keyfiyyət balansı mükəmməldir.",Positive,qiymət|keyfiyyət,false,false,multi_topic
+21,"Əla təcrübə oldu, yenidən buradan sifariş edəcəyəm.",Positive,,false,false,no_topic
+22,"Kuryer zəng vurub dəqiq vaxtda gətirdi, məhsul da orijinaldır.",Positive,çatdırılma|keyfiyyət,false,false,multi_topic
+23,"Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",Neutral,çatdırılma|keyfiyyət,false,true,mixed_sentiment
+24,"Qiyməti bir az bahadır, lakin keyfiyyəti yaxşı olduğu üçün qəbul etmək olar.",Neutral,qiymət|keyfiyyət,false,true,mixed_sentiment
+25,"Xidmət səviyyəsi yaxşı idi, amma kuryer 2 gün gec gəldi.",Neutral,xidmət|çatdırılma,false,true,mixed_sentiment
+26,"Məhsul keyfiyyətcə normaldır, amma bu qiymətə daha yaxşısını gözləyirdim.",Neutral,keyfiyyət|qiymət,false,true,mixed_sentiment
+27,"Kuryer vaxtında gətirdi, lakin müştəri xidməti suallarıma gec cavab verdi.",Neutral,çatdırılma|xidmət,false,true,mixed_sentiment
+28,"Qiymətlər münasibdir, amma satıcıların münasibəti bir az soyuq idi.",Neutral,qiymət|xidmət,false,true,mixed_sentiment
+29,"Məhsulun rəngi xoşuma gəldi və möhkəmdir, sadəcə çatdırılma qutusu əzilmişdi.",Neutral,keyfiyyət|çatdırılma,false,true,mixed_sentiment
+30,"Servis əladır, amma qiymətlər son vaxtlar xeyli qalxıb.",Neutral,xidmət|qiymət,false,true,mixed_sentiment
+31,"Keyfiyeti pis deyil, sadece catdirilma bir az uzandi, idare eder.",Neutral,keyfiyyət|çatdırılma,false,true,mixed_typos_slang
+32,"Доставка вовремя, но цена немного завышена.",Neutral,çatdırılma|qiymət,false,true,russian_mixed
+33,"Sifarişi dünən rəsmiləşdirdim, hazırda gözləmə mərhələsindədir.",Neutral,,false,false,no_topic
+34,"Standart mağaza təcrübəsidir, xüsusi üstünlük və ya problem görmədim.",Neutral,,false,false,no_topic
+35,"Məhsulun ölçüsü orta standartdadır, istifadə etdikcə baxacağıq.",Neutral,keyfiyyət,false,false,clean_az
+36,"Çatdırılma deyildiyi kimi 3 iş günü ərzində baş tutdu.",Neutral,çatdırılma,false,false,clean_az
+37,"Qiymət bazar ortalamasındadır, nə baha, nə də ucuz.",Neutral,qiymət,false,false,clean_az
+38,"Dəstək xətti standart cavab verdi, məlumat kifayət qədər aydın idi.",Neutral,xidmət,false,false,clean_az
+39,"İlk dəfədir sifariş edirəm, hələ tam fikir formalaşmayıb.",Neutral,,false,false,no_topic
+40,"Norm mehsuldu, ne super ne pis, adi gunluk istifade ucun gedir.",Neutral,keyfiyyət,false,false,typos_slang
+41,"Qablaşdırma sadə idi, məhsul da adi mağazalardakı kimidir.",Neutral,çatdırılma|keyfiyyət,false,false,multi_topic
+42,"Kuryer gəlməzdən əvvəl zəng etdi, adi qaydada təhvil aldım.",Neutral,çatdırılma,false,false,clean_az
+43,"The delivery was slightly slow, though the build quality is decent.",Neutral,çatdırılma|keyfiyyət,false,true,english_mixed
+44,"Satış təmsilçisi məlumatı göndərdi, qiymət siyahısına baxıram.",Neutral,xidmət|qiymət,false,false,multi_topic
+45,"Əla, sifarişim cəmi 3 həftəyə gəldi, bu sürət rekorddur!",Negative,çatdırılma,true,false,sarcastic
+46,"Bravo, operator sualıma cavab vermək əvəzinə telefonu üzümə qapatdı, əsl peşəkarlıq!",Negative,xidmət,true,false,sarcastic
+47,"Super qiymətdir vallah, bazar qiymətindən cəmi iki dəfə baha satırsınız, halal olsun.",Negative,qiymət,true,false,sarcastic
+48,"Möhtəşəm keyfiyyətdir, ilk günündəcə cırılıb əlimdə qaldı, təşəkkürlər!",Negative,keyfiyyət,true,false,sarcastic
+49,"Çox sağ olun, 1 saat əvəzinə cəmi 2 günə gətirdiniz, tələsməyə ehtiyac yox idi.",Negative,çatdırılma,true,false,sarcastic
+50,"Müştəri xidmətinizə heyran qaldım, 4 gündür yazdığım mesaja hələ də cavab yoxdur.",Negative,xidmət,true,false,sarcastic
+51,"Əla endirim eləmisiniz, dünən 50 manat olan malı bu gün 65-ə 'endirmisiniz'.",Negative,qiymət,true,false,sarcastic
+52,"Kuryer o qədər diqqətlidir ki, qutunu qapının ağzına atıb qaçıb, afərin!",Negative,çatdırılma,true,false,sarcastic
+53,"Tam originaldır deyəsən, plastik iyi bütün otağı bürüyüb, keyfiyyət zirvədədir.",Negative,keyfiyyət,true,false,sarcastic
+54,"Super servis, mağazada satıcılar müştəriyə baxmaq belə istəmir, çox qonaqpərvərsiniz.",Negative,xidmət,true,false,sarcastic
+55,"Sifariş yarımçıq gəldi, üstəlik kuryer kobud danışdı. Həqiqətən mükəmməl təcrübə idi!",Negative,çatdırılma|xidmət,true,false,sarcastic_multi
+56,"Ela mehsuldu vallah, 2 defe isledenden sonra xarab oldu, pullar halaliniz olsun.",Negative,keyfiyyət|qiymət,true,false,sarcastic_slang
+57,"Məhsul qırıq və işləməyən vəziyyətdə gəldi, keyfiyyəti bərbaddır.",Negative,keyfiyyət,false,false,clean_az
+58,"Çatdırılma çox ləngdir, 5 gündür sifarişi gözləyirəm.",Negative,çatdırılma,false,false,clean_az
+59,"Qiymətlər həddindən artıq bahadır, bu məbləğə heç dəyməz.",Negative,qiymət,false,false,clean_az
+60,"Dəstək xidməti çox kobud davranır, problemimi həll etmədilər.",Negative,xidmət,false,false,clean_az
+61,"Həm qiyməti baha idi, həm də materialı çox ucuz plastikdir.",Negative,qiymət|keyfiyyət,false,false,multi_topic
+62,"Kuryer ünvanı tapa bilmədi və nəzakətsiz danışdı, bir də sifariş vermərəm.",Negative,çatdırılma|xidmət,false,false,multi_topic
+63,"Heç bəyənmədim, vaxt itkisidir, peşman oldum.",Negative,,false,false,no_topic
+64,"Qimetler cox baha, xidmet de sifir, hec meslehet gormurem.",Negative,qiymət|xidmət,false,false,typos_slang
+65,"Tovar brak cixdi, dostavka da 4 gun gecikdi, очень плохо.",Negative,keyfiyyət|çatdırılma,false,false,latin_cyrillic_mix
+66,"Çox məyus oldum, bir daha buradan alış-veriş etməyəcəyəm.",Negative,,false,false,no_topic
